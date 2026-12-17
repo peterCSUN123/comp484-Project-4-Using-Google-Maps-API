@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSUN Map Game | Matador Hunt</title>
+  <link rel="stylesheet" href="CSUN Map game.css">
+  <script src="CSUN Map game.js"></script>
+ 
+  <script async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAK_WsSQdbPnrAPoRcGlM4z0w9Y-D-_vTs&callback=initMap&v=weekly">
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="#top" aria-label="CSUN Matador Map Game">
+        <img class="brand-logo" src="CSUNS.svg.webp" alt="California State University, Northridge seal">
+        <span class="brand-name">Matador <span>Map</span></span>
+      </a>
+      <p class="header-note">Five locations. One campus.</p>
+    </div>
+  </header>
+
+  <main class="page" id="top">
+    <header class="page-header">
+      <p class="eyebrow">A CSUN campus game</p>
+      <h1>Find the CSUN <span class="title-accent">Locations.</span></h1>
+      <p class="instructions">Double-click the map where you think the requested place is. The map stays fixed while you play.</p>
+    </header>
+
+    <section class="game-panel">
+      <div class="game-copy">
+        <p id="status" role="status" aria-live="polite">Loading the CSUN map...</p>
+        <p id="progress">Location 1 of 5</p>
+      </div>
+      <div class="game-stats">
+        <p id="score">Score: 0 / 5</p>
+        <p id="timer" aria-live="off">Time: 0:00</p>
+        <p id="high-score" aria-live="polite">High score: 0 / 5</p>
+      </div>
+      <button id="next-button" type="button" hidden>Next location</button>
+    </section>
+
+    <div id="map" role="application" aria-label="Map of the CSUN campus"></div>
+    
+  </main>
+</body>
+</html>
